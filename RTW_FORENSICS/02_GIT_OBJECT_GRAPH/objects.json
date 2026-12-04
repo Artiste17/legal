@@ -1,0 +1,251 @@
+{
+  "classification": "PUBLIC_SOURCE_DERIVED",
+  "objects": {
+    "051344f3060447d2fc7d3bac2f6ac8eb12fa4ee2": {
+      "bytes": 122,
+      "payload_sha256": "f4c32be36dff1e26c165086d2ff358af8fbe842a68e4dbf761e85c64ee78ebd0",
+      "type": "tree"
+    },
+    "0b63d86d5955cd8e419d533e0ba55f25bfee18e1": {
+      "bytes": 13503,
+      "payload_sha256": "dff82c405d7691273948d5a774cb25e80e401969e940c86f571fa801dc675424",
+      "type": "blob"
+    },
+    "12136117297bd1260360ffa5edfed0bedbec7e1b": {
+      "bytes": 257,
+      "payload_sha256": "f0a742a3e4a597e10212cfb9681eb02973e79ce10026f16aaec9bb8681aa0999",
+      "type": "commit"
+    },
+    "12fc29280061a452f3830f13d6daa3ae744deec5": {
+      "bytes": 122,
+      "payload_sha256": "2382f84e2a7a1f76c5efb27227e5ee729479fe30063cab0452a041f6defb95c5",
+      "type": "tree"
+    },
+    "15ad75263fa6abd2808133d2e2075001088ce4aa": {
+      "bytes": 194,
+      "payload_sha256": "08c8d065dd858ef2b3e8030719b9251d4e7247a32b7b29a521593e4e5533ce99",
+      "type": "tree"
+    },
+    "1a25835cdabf17838132918f2546cdd3d2d1be2d": {
+      "bytes": 881,
+      "payload_sha256": "0f2b213addccf186f70e809eb6c66e38ee5d6eeff87e2fba63b5f1af3032ebfd",
+      "type": "blob"
+    },
+    "1e418deef3d988f5322f57b39f7476d337835371": {
+      "bytes": 243,
+      "payload_sha256": "213c5956e7f0a5794215227537d1c1a192c72fa078787955c08940be1f83d867",
+      "type": "commit"
+    },
+    "1eeecb5d547e5dff3b6a7bc7cf6a64bb08cb3bb6": {
+      "bytes": 138,
+      "payload_sha256": "add5ae8c90a8037ef79bfa71ffa86c0a5f8d682762d769e542bc7406b7e9cc24",
+      "type": "tree"
+    },
+    "31b8e820a20639e1bf6337fbc2801ee3185852af": {
+      "bytes": 286,
+      "payload_sha256": "53413fab3eee715b07f89bc4b427beea737312ccb32e3a4ea7497c3a5119ffd1",
+      "type": "commit"
+    },
+    "37621a73ef6dd35d9e02af5fabe3027bfa9f49c7": {
+      "bytes": 135,
+      "payload_sha256": "ac1c9d101f6049ed1717fdc88fc07493bddd748cc8396e219aac25f3a890d403",
+      "type": "tree"
+    },
+    "3e78624134f87d83f814c7fdd2a048f802b39169": {
+      "bytes": 243,
+      "payload_sha256": "cbd4b842aa7bc3bbfe81da2a8b81f1fcdaa615d4bce80765defb998e37b25348",
+      "type": "commit"
+    },
+    "3fa56a5e8ae8064a3eac31d4e8ff7fcc630cd110": {
+      "bytes": 245,
+      "payload_sha256": "4161aa8983fad01d5ea53272b7b62346aec36e1ca04a7afc5a288153c99aece3",
+      "type": "commit"
+    },
+    "42343dba825ff0636a511bc13b36623e5914b2bd": {
+      "bytes": 365,
+      "payload_sha256": "90ef03f5fd5be1a67ed1e33ee1416c5613ffb3813db256077e97d6d15175d5ac",
+      "type": "commit"
+    },
+    "46a861a863e3b22259f871de52445f1a6464a702": {
+      "bytes": 157,
+      "payload_sha256": "03155378fb426580cc65145bab4caa37eedcf7c9ee99f04ae4cf8c43939f4737",
+      "type": "tree"
+    },
+    "4b625792f2b1db7f81d69babadf205a4c57d0320": {
+      "bytes": 122,
+      "payload_sha256": "71f7c876c2bae555d5cc6a3f31605d3aac3d74bf8ef024cb89e6d6b3aef0632e",
+      "type": "tree"
+    },
+    "4f4fd21b3f4a000a9050ec9f2cb163b541c2a566": {
+      "bytes": 242,
+      "payload_sha256": "657418dfeb805cef95c658324b4abc7e64ec8479989d3ab357758f5af41f5c46",
+      "type": "commit"
+    },
+    "55d7ecff0f1d3e6d43d898e90234dbcaea4ca3cd": {
+      "bytes": 159,
+      "payload_sha256": "e050d33a9abb548d65af69318ecaaf0c74edf0aa0b00eb643f640086c47737ab",
+      "type": "tree"
+    },
+    "55f3cf8defb858913a28814262a160931724de51": {
+      "bytes": 884,
+      "payload_sha256": "2a129200e6ce90a6d4747cc79cfe0fb4bac584ff89566333440635ec409da890",
+      "type": "blob"
+    },
+    "5b2fb3e6b6dc5f377a7f060b704fd8644a06164a": {
+      "bytes": 283,
+      "payload_sha256": "3356a5bcdd9a05b65b77397459a288722edaa2b8f61ae0cc7cf1b899fd4ce706",
+      "type": "tree"
+    },
+    "65b2584b541b60a5c8dc8bd42d09590c0c3ed032": {
+      "bytes": 285,
+      "payload_sha256": "6219bcc88ddcebc0ce5733d07d006715813861581609855c533127626205ae8e",
+      "type": "commit"
+    },
+    "68214346f05fd3ce8332ec1352581537af5a1d00": {
+      "bytes": 64,
+      "payload_sha256": "afb8c9dce5d56ccb4e2f832b44a10a0a734c675df62aaee511729bf6b63419fb",
+      "type": "tree"
+    },
+    "6ddbc8f78133c614144ec5b1f2b058fb2e03a1c2": {
+      "bytes": 3563,
+      "payload_sha256": "5da130193a3191e22409ce959b96e70b083d3affab14b0dc59b55911b3b83e45",
+      "type": "blob"
+    },
+    "70c0c305dd82f6bb50ae2badcf3af1add2c613bf": {
+      "bytes": 241,
+      "payload_sha256": "dae625157c64b89400270aa15b02741993c780f37bef825e3d639af1d41087f3",
+      "type": "commit"
+    },
+    "71ee7c995cfd183b6d7c2c7ae017a6fc18875fbe": {
+      "bytes": 946,
+      "payload_sha256": "7e47e1c461916612f74a4f24ab4971e2b56160a1ce8f606798400cac8346de01",
+      "type": "blob"
+    },
+    "78938d39927ad7d67652a2b17ee168e709aef979": {
+      "bytes": 197,
+      "payload_sha256": "463a398b0c23436c83c0d8962b8316b63a63b2ee02b212a12f91320b9841f5f1",
+      "type": "commit"
+    },
+    "7965ea167c3954b1a3f2955ad924789955ffbc4d": {
+      "bytes": 50,
+      "payload_sha256": "c76441c7709fac3f318c35b6d9ff30498414a466e0786ce4ecf905cc059d1851",
+      "type": "tree"
+    },
+    "7e3623faf3f2857b7e5153b8d42c662010d84030": {
+      "bytes": 83,
+      "payload_sha256": "4dccd436f91c31a2ab3eb182e88e1e61a12e38a20483d47c0c61e12938992748",
+      "type": "tree"
+    },
+    "7eee4296c70c205fb6e2e3456261a19f34411267": {
+      "bytes": 5890,
+      "payload_sha256": "44d21945e2220ed4f98da8376fc1fb00f6daca66dc7b418acfb73428170aa4e2",
+      "type": "blob"
+    },
+    "7f36a040428a552534692876f6c73b5657bba32e": {
+      "bytes": 785,
+      "payload_sha256": "0a2dd7850ba8e040fd23c4bfadabf2de8b375cef33a199c9366cdbda164619a4",
+      "type": "blob"
+    },
+    "8059c165b91b14f455fc3cfd8544fb8ef8463b70": {
+      "bytes": 83,
+      "payload_sha256": "10b25503237ee5d3a16b7bfa9d3638b6ca0d12d6971fd0ade72fc1bac60f0937",
+      "type": "tree"
+    },
+    "82247358be0a18536618419149d0202aca57c5d4": {
+      "bytes": 157,
+      "payload_sha256": "c409fca061581fefc4abf32fc405379bef5a394c3c83f5c87d2005cdf704a98e",
+      "type": "tree"
+    },
+    "844d3d267592213154dbcd14736a3e6d87492185": {
+      "bytes": 122,
+      "payload_sha256": "2e91ee0c1b5986df08a1551e72e3505d08c4b07017fc13e1c507deda30627c4e",
+      "type": "tree"
+    },
+    "84c620583597ef6e1ccac1e74812aa5e1bb6f696": {
+      "bytes": 6148,
+      "payload_sha256": "c9f4d05f13e2c086b77a8a640f25e6a6628a12f3dc9e3fc6a4021efb5b6ff88e",
+      "type": "blob"
+    },
+    "873a650881119d2c86e67e8966af786d5cd1cc4a": {
+      "bytes": 248,
+      "payload_sha256": "bdba4f2281e7dc06b7abf47bc74478e7884be15a7029b81f224645db3c63b038",
+      "type": "commit"
+    },
+    "a6bae2bf417a91216bee51d2360f3c8a95dea941": {
+      "bytes": 1056,
+      "payload_sha256": "e2c8273e11feb4ee00be5dc4062526e974f074c55f1a91bbb58f8ce90fdec752",
+      "type": "blob"
+    },
+    "b07405dd7aea4bab1209c46181d3b1a9e8a71700": {
+      "bytes": 34860,
+      "payload_sha256": "98a068850a2ad1e0e573c0ff22fea89923d7b5dcc660afa8f34b0300342f0ae5",
+      "type": "blob"
+    },
+    "b5056e4e173ea646dd90c8167f3af08d5bcf8c90": {
+      "bytes": 50,
+      "payload_sha256": "0cfdfce931ce48c720e239487ae8de84f81fb74b78713c9ca158c768dbf45b54",
+      "type": "tree"
+    },
+    "ba070294ba8a93b50118d9d35ecea91c810ae486": {
+      "bytes": 239,
+      "payload_sha256": "eb1a6854821c9132464545acf620c6fc1c1686f1641112a654e6652b002fbf83",
+      "type": "commit"
+    },
+    "c17887ecd60bc87f28802365c4972dacdba92e94": {
+      "bytes": 48404,
+      "payload_sha256": "5013bf3652c7c9761e8c1504e4406aadbc0f03f8427442c3a6f068385a1b4ae4",
+      "type": "blob"
+    },
+    "c8e46f9517c898032b361b4256b835a1a37257bd": {
+      "bytes": 34856,
+      "payload_sha256": "0e771b40694964f198aba9ffc78fe456450955825aaf4fabc4b2115f7e09ff92",
+      "type": "blob"
+    },
+    "d0910dfa688e787a6c9d78e3abb692e22c909b9b": {
+      "bytes": 157,
+      "payload_sha256": "c5bb720e0c3d79a8101859428b71c3c1b93c5b524e1321bcc9bb2e69ad4808d0",
+      "type": "tree"
+    },
+    "d6e6b78986dd6c93b63f8caff98f9c16298b1ef3": {
+      "bytes": 6148,
+      "payload_sha256": "635178511cec72cf73076a124abf89ef774f0022065145db6adb0fd86f789bd0",
+      "type": "blob"
+    },
+    "e5d025dd6235a04223c24cc3b7d9fd8d4832b091": {
+      "bytes": 383,
+      "payload_sha256": "dddf43f97555355ce996ed0950e48053d3ed507658f51f163ddb037b0e9e6700",
+      "type": "commit"
+    },
+    "e6b36b506ed52b6db5cbb5fdcba3a0371c2d5670": {
+      "bytes": 354,
+      "payload_sha256": "2e22aa2213f36e550323ea2f7655ed430479c2f171ca58d70a81d1889070c274",
+      "type": "commit"
+    },
+    "eb6bbfba025782659387e833a5c902731e2a510d": {
+      "bytes": 245,
+      "payload_sha256": "ee0646d5c96954f5cd731dfd97eb207f082789bad8d4d91064733f6b7ae104a8",
+      "type": "commit"
+    },
+    "f35eae9c55fa25ff17f1f28e834ea9e688e7d3dc": {
+      "bytes": 82,
+      "payload_sha256": "7e7859a8f809781cba80b5dbe528c978e4dc0aa66df33e94758cc6a308f52134",
+      "type": "tree"
+    },
+    "f7e0c30036603ba05b11433fa7251eb766bb9f04": {
+      "bytes": 37,
+      "payload_sha256": "79cf70b321b0e05e83509c0f08bfbb7e874aabe2e7c7d155123c6197fea8311e",
+      "type": "tree"
+    },
+    "fbab5440d10691d35634abba5b4b2a096796288d": {
+      "bytes": 210,
+      "payload_sha256": "2241559f1dca07d25e7c3a1885136dce656ecebc4d5acd4da3c22c477e1de408",
+      "type": "tree"
+    },
+    "fc4986e6337fc4156a1f38457736077c7350cffa": {
+      "bytes": 83,
+      "payload_sha256": "f8b11ecd32904c435a4ad0f7982b79e734bb49fac9af177987255372844f8c94",
+      "type": "tree"
+    }
+  },
+  "observed_date": "2026-12-04"
+}
